@@ -10,6 +10,9 @@ Aplikasi simulasi vending machine sederhana berbasis antarmuka command line (ter
 - Perulangan (for / while loop)
 - Operasi aritmatika dan logika
 
+## Flowchart Program
+![Flowchart Vending Machine](flowchart-vending-machine-rapi.png)
+
 ## Fitur Program
 1. Menampilkan daftar produk beserta harga satuan dan sisa stok.
 2. Validasi input pilihan nomor produk.
