@@ -1,0 +1,99 @@
+<mxfile host="app.diagrams.net" modified="2026-11-27T00:00:00.000Z" agent="Hermes" version="24.7.17">
+  <diagram id="vending-rapi" name="Flowchart Vending Machine">
+    <mxGraphModel dx="1400" dy="2300" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        
+        <mxCell id="title" value="FLOWCHART PROGRAM VENDING MACHINE" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="380" y="30" width="440" height="40" as="geometry"/></mxCell>
+        
+        <mxCell id="start" value="Mulai" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="480" y="90" width="200" height="50" as="geometry"/></mxCell>
+        
+        <mxCell id="init" value="Inisialisasi harga produk, stok awal,&#xa;jumlah penjualan, dan total pendapatan" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="380" y="170" width="400" height="65" as="geometry"/></mxCell>
+        
+        <mxCell id="menu" value="Tampilkan daftar produk dan harga" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="390" y="275" width="380" height="60" as="geometry"/></mxCell>
+        
+        <mxCell id="inppil" value="Input pilihan produk" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="410" y="370" width="340" height="55" as="geometry"/></mxCell>
+        
+        <mxCell id="chkpil" value="Pilihan produk valid?" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="440" y="460" width="280" height="110" as="geometry"/></mxCell>
+        
+        <mxCell id="errpil" value="Tampilkan pesan error" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="820" y="488" width="260" height="55" as="geometry"/></mxCell>
+        
+        <mxCell id="setprod" value="Tentukan nama, harga, dan stok produk" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="390" y="610" width="380" height="55" as="geometry"/></mxCell>
+        
+        <mxCell id="chkstok" value="Stok tersedia?" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="460" y="700" width="240" height="110" as="geometry"/></mxCell>
+        
+        <mxCell id="errstok" value="Tampilkan &quot;Stok habis&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="820" y="728" width="260" height="55" as="geometry"/></mxCell>
+        
+        <mxCell id="inpqty" value="Input jumlah pembelian" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="410" y="850" width="340" height="55" as="geometry"/></mxCell>
+        
+        <mxCell id="chkqty" value="Jumlah valid dan&#xa;tidak melebihi stok?" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="420" y="940" width="320" height="120" as="geometry"/></mxCell>
+        
+        <mxCell id="errqty" value="Tampilkan jumlah tidak valid" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="820" y="972" width="260" height="55" as="geometry"/></mxCell>
+        
+        <mxCell id="calctot" value="Hitung total harga pembelian" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="410" y="1100" width="340" height="50" as="geometry"/></mxCell>
+        
+        <mxCell id="inpuang" value="Tampilkan total harga pembelian&#xa;Input uang pembayaran" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="390" y="1185" width="380" height="60" as="geometry"/></mxCell>
+        
+        <mxCell id="chkuang" value="Uang cukup?" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="460" y="1285" width="240" height="110" as="geometry"/></mxCell>
+        
+        <mxCell id="erruang" value="Tampilkan uang tidak cukup" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="820" y="1312" width="260" height="55" as="geometry"/></mxCell>
+        
+        <mxCell id="procsucc" value="Hitung uang kembalian, kurangi stok,&#xa;serta catat produk terjual dan pendapatan" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="360" y="1435" width="440" height="65" as="geometry"/></mxCell>
+        
+        <mxCell id="iosucc" value="Transaksi berhasil!&#xa;Keluarkan produk dan serahkan kembalian" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="370" y="1540" width="420" height="60" as="geometry"/></mxCell>
+        
+        <mxCell id="inplagi" value="Input &quot;Beli lagi? (y/n)&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="420" y="1670" width="320" height="55" as="geometry"/></mxCell>
+        
+        <mxCell id="chklagi" value="Beli lagi?" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="460" y="1765" width="240" height="110" as="geometry"/></mxCell>
+        
+        <mxCell id="outlap" value="Tampilkan laporan penjualan akhir:&#xa;Sisa stok dan total pendapatan" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="380" y="1915" width="400" height="65" as="geometry"/></mxCell>
+        
+        <mxCell id="end" value="Selesai" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="480" y="2020" width="200" height="50" as="geometry"/></mxCell>
+        
+        <!-- EDGES -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="start" target="init"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="init" target="menu"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="menu" target="inppil"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="inppil" target="chkpil"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <mxCell id="e5" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="chkpil" target="errpil"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="chkpil" target="setprod"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="setprod" target="chkstok"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="chkstok" target="errstok"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="chkstok" target="inpqty"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="inpqty" target="chkqty"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="chkqty" target="errqty"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="chkqty" target="calctot"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="calctot" target="inpuang"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="inpuang" target="chkuang"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <mxCell id="e15" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="chkuang" target="erruang"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e16" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="chkuang" target="procsucc"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <mxCell id="e17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="procsucc" target="iosucc"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <!-- Error collector edges (Right Rail) -->
+        <mxCell id="e18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="errpil" target="inplagi"><mxGeometry relative="1" as="geometry"><Array points="1120,515;1120,1630;580,1630"/></Array></mxGeometry></mxCell>
+        <mxCell id="e19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeWidth=2;" edge="1" parent="1" source="errstok"><mxGeometry relative="1" as="geometry"><Array points="1120,755"/></Array></mxGeometry></mxCell>
+        <mxCell id="e20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeWidth=2;" edge="1" parent="1" source="errqty"><mxGeometry relative="1" as="geometry"><Array points="1120,999"/></Array></mxGeometry></mxCell>
+        <mxCell id="e21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeWidth=2;" edge="1" parent="1" source="erruang"><mxGeometry relative="1" as="geometry"><Array points="1120,1339"/></Array></mxGeometry></mxCell>
+        
+        <!-- Success path entering inplagi -->
+        <mxCell id="e22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="iosucc" target="inplagi"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <mxCell id="e23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="inplagi" target="chklagi"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <!-- Loop back up to menu (Left Rail) -->
+        <mxCell id="e24" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="chklagi" target="menu"><mxGeometry relative="1" as="geometry"><Array points="80,1820;80,250;580,250"/></Array></mxGeometry></mxCell>
+        
+        <!-- End path (Straight Down) -->
+        <mxCell id="e25" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="chklagi" target="outlap"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;" edge="1" parent="1" source="outlap" target="end"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
