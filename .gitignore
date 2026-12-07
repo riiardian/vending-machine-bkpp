@@ -1,7 +1,0 @@
-.DS_Store
-*.tmp
-flowchart*
-*.docx
-*.pdf
-*.typ
-generate_docx.py

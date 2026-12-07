@@ -32,5 +32,5 @@ Aplikasi simulasi vending machine sederhana berbasis antarmuka command line (ter
 ## Cara Menjalankan Program
 Pastikan Go sudah terinstal pada komputer Anda, kemudian jalankan:
 ```bash
-go run src/main.go
+go run main.go
 ```
