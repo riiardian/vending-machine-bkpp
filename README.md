@@ -6,7 +6,7 @@ Program Studi S1 Teknologi Informasi
 ## Deskripsi Singkat
 Aplikasi simulasi vending machine sederhana berbasis antarmuka command line (terminal) yang dibuat menggunakan bahasa pemrograman Go. Program ini menerapkan konsep dasar pemrograman seperti:
 - Tipe data (integer, string)
-- Percabangan (if-else dan switch)
+- Percabangan (if, else if, dan else)
 - Perulangan (for / while loop)
 - Operasi aritmatika dan logika
 
